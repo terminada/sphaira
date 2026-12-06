@@ -1384,5 +1384,10 @@
   "ABI warning: compatibility issues": "ABI warning: compatibility issues",
   "Shows a warning for homebrew built for an older ABI. These applications may have compatibility issues.": "Shows a warning for homebrew built for an older ABI. These applications may have compatibility issues.",
   "Installing is not supported on Switch 2": "Installing is not supported on Switch 2",
-  "Installed: %zu  |  Failed: %zu": "Installed: %zu  |  Failed: %zu"
+  "Installed: %zu  |  Failed: %zu": "Installed: %zu  |  Failed: %zu",
+  "Session Log": "Session Log",
+  "Waiting for files...": "Waiting for files...",
+  "OK: %zu  |  Failed: %zu": "OK: %zu  |  Failed: %zu",
+  "Transfer stopped, press B to exit...": "Transfer stopped, press B to exit...",
+  "Finished! Press B to exit...": "Finished! Press B to exit..."
 }
